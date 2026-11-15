@@ -8,7 +8,7 @@ export default function Hero() {
 
 	return (
 		<section className="bg-[#0A2463] p-5 lg:p-10 w-full lg:flex-1 flex
-			flex-col-reverse lg:flex-row gap-6 lg:gap-12
+			flex-col-reverse lg:flex-row gap-10 lg:gap-50
 			items-center">
 			<div className="flex flex-col items-center lg:items-start gap-8 lg:gap-10">
 				<div>
@@ -16,8 +16,8 @@ export default function Hero() {
 						<Dot className="bg-green-300 rounded-full"></Dot>Available for projects</Badge>
 				</div>
 
-				<div className="text-white flex flex-col items-center lg:items-start gap-4 lg:gap-6">
-					<div className="flex flex-col items-center lg:items-start gap-10 lg:gap-5">
+				<div className="text-white flex flex-col items-center lg:items-start gap-5 lg:gap-6">
+					<div className="flex flex-col items-center lg:items-start gap-5 lg:gap-5">
 						<h1 className="text-center lg:text-left text-5xl sm:text-6xl lg:text-8xl text-green-300">Hi, I'm Jomar</h1>
 						<h2 className="text-center lg:text-left text-2xl sm:text-3xl lg:text-5xl font-bold text-white/90">I build websites and games.</h2>
 						<p className="text-base text-white/60 text-center leading-relaxed px-6 max-w-md">
@@ -34,7 +34,7 @@ export default function Hero() {
 			</div>
 
 			<div>
-				<img src="casual_me.webp" className="w-52 h-52 sm:w-64 sm:h-64 lg:w-80 lg:h-80 rounded-full object-cover brightness-95 saturate-100 ring-2 ring-green-300" />
+				<img src="casual_me.webp" className="w-52 h-52 sm:w-64 sm:h-64 lg:w-80 lg:h-80 rounded-full object-cover brightness-95 saturate-100 ring-2 ring-green-300 mt-5" />
 			</div>
 		</section>
 	)

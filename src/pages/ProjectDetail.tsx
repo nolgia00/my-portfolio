@@ -1,4 +1,5 @@
 import { Link, useParams } from "react-router-dom"
+import { useState } from "react";
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { ArrowLeft, ExternalLink } from "lucide-react"
@@ -7,6 +8,8 @@ import { projects } from "../data/projects"
 export default function ProjectDetail() {
 	const { id } = useParams()
 	const project = projects.find((p) => p.id === id)
+
+	const [isFullScreen, setIsFullScreen] = useState(false);
 
 	if (!project) {
 		return (
@@ -22,12 +25,53 @@ export default function ProjectDetail() {
 	const Icon = project.icon
 
 	return (
-		<section className="px-4 sm:px-6 py-8 max-w-3xl mx-auto w-full">
+		<section className="px-4 sm:px-6 py-8 max-w-3xl mx-auto w-full bg-[#0A2463] min-h-screen overflow-x-clip">
 			<Link to="/projects" className="flex items-center gap-2 text-white/60 hover:text-white mb-5">
 				<ArrowLeft className="w-5 h-5" /> Back to Projects
 			</Link>
 
-			<img src={project.image} alt={project.title} className="w-full h-60 sm:h-72 object-cover rounded-xl border border-white/10" />
+			{/* CLICKABLE IMAGE - pang-preview lang, cropped */}
+			<button
+				onClick={() => setIsFullScreen(true)}
+				className="block w-full cursor-zoom-in group relative overflow-hidden rounded-xl border border-white/10"
+			>
+				<img
+					src={project.image}
+					alt={project.title}
+					className="w-full h-60 sm:h-72 object-cover object-[50%_18%] block group-hover:opacity-90 transition"
+				/>
+				{/* Maliit na hint na clickable siya */}
+				<span className="absolute bottom-3 right-3 bg-black/70 text-white text-xs px-2 py-1 rounded-full">
+					Click to expand 🔍
+				</span>
+			</button>
+			{/* FULLSCREEN MODAL */}
+			{isFullScreen && (
+				<div
+					onClick={() => setIsFullScreen(false)}
+					className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4 cursor-zoom-out"
+				>
+					{/* X Button */}
+					<button
+						onClick={() => setIsFullScreen(false)}
+						className="absolute top-4 right-4 text-white bg-white/10 hover:bg-white/20 w-10 h-10 rounded-full text-xl"
+					>
+						✕
+					</button>
+
+					{/* Yung buong image, walang crop */}
+					<img
+						src={project.image}
+						alt={project.title}
+						onClick={(e) => e.stopPropagation()} // para pag ni-click yung image mismo, hindi magsara
+						className="max-h-[90vh] max-w-full object-contain rounded-lg"
+					/>
+
+					<p className="absolute bottom-4 text-white/60 text-sm">
+						Click anywhere to close
+					</p>
+				</div>
+			)}
 
 			<div className="flex items-center gap-2.5 mt-6">
 				<span className="bg-green-300 p-2 rounded-lg">
@@ -59,9 +103,11 @@ export default function ProjectDetail() {
 				</a>
 			) : (
 				<p className="text-center text-white/40 text-sm mt-6 bg-white/5 py-3 rounded-md">
-					Mock data — real link will be add if the project existed. this button will be live.
+					Mock data. real links will be added.
 				</p>
 			)}
+
 		</section>
 	)
 }
+

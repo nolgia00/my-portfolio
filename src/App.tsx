@@ -2,7 +2,9 @@ import { Link, Route, Routes, useNavigate } from "react-router-dom"
 import { Button } from "@/components/ui/button"
 import { Label } from "@/components/ui/label"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
-import { Code2, Globe, Mail, Menu, Play } from "lucide-react"
+import { Code2, Menu } from "lucide-react"
+import { FaGithub, FaYoutube } from "react-icons/fa";
+import { SiGmail } from "react-icons/si";
 
 import Hero from "./pages/Hero"
 import About from "./pages/About"
@@ -75,13 +77,13 @@ export default function App() {
 
               <div className="flex justify-center gap-3">
                 <a href="https://github.com/nolgia00" target="_blank" rel="noreferrer" className="bg-white/10 hover:bg-green-300 hover:text-[#0A2463] text-white p-3 rounded-full transition">
-                  <Globe className="w-5 h-5" />
+                  <FaGithub className="w-5 h-5" />
                 </a>
                 <a href="https://youtube.com/@nolgia4937" target="_blank" rel="noreferrer" className="bg-white/10 hover:bg-green-300 hover:text-[#0A2463] text-white p-3 rounded-full transition">
-                  <Play className="w-5 h-5" />
+                  <FaYoutube className="w-5 h-5" />
                 </a>
                 <a href="mailto:jomarescalera05@gmail.com" className="bg-white/10 hover:bg-green-300 hover:text-[#0A2463] text-white p-3 rounded-full transition">
-                  <Mail className="w-5 h-5" />
+                  <SiGmail className="w-5 h-5" />
                 </a>
               </div>
 
