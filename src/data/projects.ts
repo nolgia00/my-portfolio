@@ -7,6 +7,7 @@ export type Project = {
 	icon: LucideIcon
 	description: string
 	longDescription: string
+	additionalDescription: string
 	tools: string[]
 	image: string
 	features: string[]
@@ -21,6 +22,7 @@ export const projects: Project[] = [
 		icon: Globe,
 		description: "Notary Checklist PWA for liaison work.",
 		longDescription: "Installable on mobile, works offline, with document checklists, client tracker, and auto-generated messages. Built for real field use.",
+		additionalDescription: "Try It: Tap 3 dots on your mobile browser then find install and create shortcut. Enjoy!",
 		tools: ["React", "Tailwind", "Vite", "VitePWA", "Vercel"],
 		image: "/liaison_home.jpg",
 		features: ["Mobile friendly", "Installable", "Works offline"],

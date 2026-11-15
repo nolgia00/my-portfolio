@@ -81,6 +81,7 @@ export default function ProjectDetail() {
 			</div>
 
 			<p className="text-white/60 text-lg mt-3 leading-relaxed">{project.longDescription}</p>
+			<p className="text-white/60 text-lg mt-3 leading-relaxed">{project.additionalDescription}</p>
 
 			<p className="font-bold text-white mt-6 mb-2">What I did:</p>
 			<ul className="space-y-2 text-white/70">
