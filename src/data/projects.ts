@@ -28,4 +28,17 @@ export const projects: Project[] = [
 		features: ["Mobile friendly", "Installable", "Works offline"],
 		liveLink: "https://liason-pro.vercel.app/",
 	},
+	{
+		id: "notary-public",
+		title: "Notary Public",
+		category: "web",
+		icon: Globe,
+		description: "Demo landing page for notaty public office.",
+		longDescription: "Introduce the business details to users who wants to know the notary details.",
+		additionalDescription: "Demo Only.",
+		tools: ["React", "Tailwind", "Vite", "VitePWA", "Vercel"],
+		image: "/notary_public.jpg",
+		features: ["Mobile friendly", "Installable", "Works offline"],
+		liveLink: "https://notary-public.jomarescalera.workers.dev",
+	},
 ]
