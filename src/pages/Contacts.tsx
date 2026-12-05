@@ -19,6 +19,8 @@ import {
 	User,
 	ChevronDown,
 } from "lucide-react"
+import { FaGithub, FaYoutube } from "react-icons/fa";
+import { SiGmail } from "react-icons/si";
 
 export default function Contacts() {
 	const [sent, setSent] = useState(false)
@@ -63,6 +65,18 @@ export default function Contacts() {
 								<Clock className="w-5 h-5 text-green-300 shrink-0" />
 								<span className="text-white/80">Usually replies within 1 day</span>
 							</div>
+							<div className="flex justify-start gap-3">
+								<a href="https://github.com/nolgia00" target="_blank" rel="noreferrer" className="bg-white/10 hover:bg-green-300 hover:text-[#0A2463] text-white p-3 rounded-full transition">
+									<FaGithub className="w-5 h-5" />
+								</a>
+								<a href="https://youtube.com/@nolgia4937" target="_blank" rel="noreferrer" className="bg-white/10 hover:bg-green-300 hover:text-[#0A2463] text-white p-3 rounded-full transition">
+									<FaYoutube className="w-5 h-5" />
+								</a>
+								<a href="mailto:jomarescalera05@gmail.com" className="bg-white/10 hover:bg-green-300 hover:text-[#0A2463] text-white p-3 rounded-full transition">
+									<SiGmail className="w-5 h-5" />
+								</a>
+							</div>
+
 						</CardContent>
 					</Card>
 
