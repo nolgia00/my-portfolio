@@ -40,7 +40,7 @@ export default function ProjectDetail() {
 					alt={project.title}
 					className="w-full h-60 sm:h-72 object-cover object-[50%_18%] block group-hover:opacity-90 transition"
 				/>
-				{/* Maliit na hint na clickable siya */}
+
 				<span className="absolute bottom-3 right-3 bg-black/70 text-white text-xs px-2 py-1 rounded-full">
 					Click to expand 🔍
 				</span>
@@ -59,11 +59,10 @@ export default function ProjectDetail() {
 						✕
 					</button>
 
-					{/* Yung buong image, walang crop */}
 					<img
 						src={project.image}
 						alt={project.title}
-						onClick={(e) => e.stopPropagation()} // para pag ni-click yung image mismo, hindi magsara
+						onClick={(e) => e.stopPropagation()}
 						className="max-h-[90vh] max-w-full object-contain rounded-lg"
 					/>
 

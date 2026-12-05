@@ -25,7 +25,7 @@ export default function App() {
   let navigate = useNavigate();
 
   return (
-    <section className="w-screen h-dvh lg:h-fit bg-blue-950 flex flex-col items-start gap-3">
+    <section className="w-screen lg:w-full lg:h-full h-dvh bg-blue-950 flex flex-col items-start gap-3">
 
       {/* DESKTOP NAV */}
       <nav className="w-full hidden lg:flex justify-between p-10">
@@ -33,7 +33,7 @@ export default function App() {
           <span className="bg-green-300 p-2 rounded-lg">
             <Code2 className="w-6 h-6 text-[#0A2463]" />
           </span>
-          <Label className="text-white text-3xl cursor-pointer">Jomar Escalera</Label>
+          <Label className="text-white text-3xl lg:text-xl cursor-pointer">Jomar Escalera</Label>
         </Link>
         <div className="self-center flex gap-3">
           {navButtons.map((b) => (

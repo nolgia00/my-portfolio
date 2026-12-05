@@ -55,9 +55,10 @@ const skills: SkillGroup[] = [
 		description: "Singing & producing my own beats",
 		icon: Music,
 		items: [
-			{ name: "FL Studio", level: 75, note: "Beats, drums, melody" },
-			{ name: "Vocals / Singing", level: 80, note: "My main instrument" },
-			{ name: "Mixing", level: 50, note: "Still learning, getting better" },
+			{ name: "FL Studio", level: 49, note: "Beats, drums, melody" },
+			{ name: "Vocals / Singing", level: 58, note: "My main instrument" },
+			{ name: "Mixing", level: 48, note: "Still learning, getting better" },
+			{ name: "Guitar", level: 33, note: "Having fun improvising" },
 		],
 		tools: ["FL Studio", "Vocals", "Beats", "Mixing"],
 	},
@@ -139,8 +140,8 @@ export default function Skills() {
 						<Sparkles className="w-6 h-6 shrink-0" /> Why this matters:
 					</p>
 					<p className="text-base mt-2 opacity-80 leading-relaxed">
-						I don't need to hire someone for art, music, or code. I can make a full game by myself —
-						Godot for the game, Ibis Paint for the art, FL Studio for the music.
+						I don't need to hire someone for music or code. I can make a full game by myself —
+						Game Engines for the game, Digital Audio Workstation (DAW) for the music.
 						That's my superpower.
 					</p>
 				</CardContent>

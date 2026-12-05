@@ -7,7 +7,7 @@ export default function Hero() {
 	let navigate = useNavigate();
 
 	return (
-		<section className="bg-[#0A2463] p-5 lg:p-10 w-full lg:flex-1 flex
+		<section className="bg-[#0A2463] p-5 lg:p-18 w-full lg:flex-1 flex
 			flex-col-reverse lg:flex-row gap-10 lg:gap-50
 			items-center">
 			<div className="flex flex-col items-center lg:items-start gap-8 lg:gap-10">

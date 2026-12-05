@@ -71,7 +71,7 @@ export default function ProjectsPage() {
 							<CardHeader className="min-w-0 pb-2">
 								<CardTitle className="flex items-start gap-2.5 text-xl leading-snug">
 									<Icon className="w-6 h-6 text-green-300 shrink-0 mt-0.5" />
-									<span className="break-words">{project.title}</span>
+									<span className="wrap-break-word">{project.title}</span>
 								</CardTitle>
 								<CardDescription className="text-white/60 text-base leading-relaxed pt-1">
 									{project.description}

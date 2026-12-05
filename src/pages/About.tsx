@@ -46,7 +46,7 @@ export default function About() {
 						I'm a self taught learner from Quezon City who likes building things from scratch.
 						I started with websites and games, but I didn't stop there — I also sing,
 						and produce music. So when I make a project, I can do
-						the code, the design, and the sound myself.
+						the code, and the sound myself.
 					</p>
 
 					<p className="mt-3 text-white/70 leading-relaxed text-base sm:text-lg">
@@ -83,6 +83,8 @@ export default function About() {
 						<Badge variant="secondary" className="text-sm px-2.5 py-1">CSS</Badge>
 						<Badge variant="secondary" className="text-sm px-2.5 py-1">JavaScript</Badge>
 						<Badge variant="secondary" className="text-sm px-2.5 py-1">Tailwind</Badge>
+						<Badge variant="secondary" className="text-sm px-2.5 py-1">React</Badge>
+						<Badge variant="secondary" className="text-sm px-2.5 py-1">Node Express</Badge>
 					</CardContent>
 				</Card>
 
@@ -96,9 +98,9 @@ export default function About() {
 						</CardDescription>
 					</CardHeader>
 					<CardContent className="flex flex-wrap gap-2">
-						<Badge variant="secondary" className="text-sm px-2.5 py-1">Godot</Badge>
 						<Badge variant="secondary" className="text-sm px-2.5 py-1">Phaser</Badge>
 						<Badge variant="secondary" className="text-sm px-2.5 py-1">Roblox</Badge>
+						<Badge variant="secondary" className="text-sm px-2.5 py-1">Godot</Badge>
 					</CardContent>
 				</Card>
 
@@ -115,6 +117,7 @@ export default function About() {
 						<Badge variant="secondary" className="text-sm px-2.5 py-1">FL Studio</Badge>
 						<Badge variant="secondary" className="text-sm px-2.5 py-1">Vocals</Badge>
 						<Badge variant="secondary" className="text-sm px-2.5 py-1">Beats</Badge>
+						<Badge variant="secondary" className="text-sm px-2.5 py-1">Guitar</Badge>
 					</CardContent>
 				</Card>
 

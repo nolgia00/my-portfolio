@@ -14,7 +14,6 @@ import {
 	Globe,
 	Gamepad2,
 	Music,
-	Palette,
 	Sparkles,
 	MessageSquare,
 	User,
@@ -36,7 +35,7 @@ export default function Contacts() {
 				Let's <span className="text-green-300">Work Together</span>
 			</h2>
 			<p className="text-white/60 mt-3 text-base sm:text-lg">
-				Got a project? Need a website, a game, a beat, or art? Message me.
+				Got a project? Need a website, a game, or beat? Message me.
 			</p>
 
 			<div className="grid grid-cols-1 lg:grid-cols-2 gap-5 mt-8 items-start">
@@ -78,15 +77,15 @@ export default function Contacts() {
 								<Globe className="w-4 h-4" /> Website
 							</Badge>
 							<Badge variant="secondary" className="text-sm px-3 py-1.5 flex items-center gap-1.5">
-								<Gamepad2 className="w-4 h-4" /> Roblox / Godot Game
+								<Globe className="w-4 h-4" /> Web App
+							</Badge>
+							<Badge variant="secondary" className="text-sm px-3 py-1.5 flex items-center gap-1.5">
+								<Gamepad2 className="w-4 h-4" /> Roblox / Godot / Phaser Game
 							</Badge>
 							<Badge variant="secondary" className="text-sm px-3 py-1.5 flex items-center gap-1.5">
 								<Music className="w-4 h-4" /> FL Studio Beat
 							</Badge>
-							<Badge variant="secondary" className="text-sm px-3 py-1.5 flex items-center gap-1.5">
-								<Palette className="w-4 h-4" /> Ibis Paint Art
-							</Badge>
-							<Badge variant="secondary" className="text-sm px-3 py-1.5">Full Project - All 4</Badge>
+							<Badge variant="secondary" className="text-sm px-3 py-1.5">Full Project - All 3</Badge>
 						</CardContent>
 					</Card>
 
@@ -96,13 +95,12 @@ export default function Contacts() {
 								<Sparkles className="w-5 h-5" /> One-Man Studio = One Price
 							</p>
 							<p className="text-[15px] mt-1.5 opacity-80 leading-relaxed">
-								You don't need to hire 4 people. I do code + art + music myself.
+								You don't need to hire 3 people. I do code + music myself.
 							</p>
 						</CardContent>
 					</Card>
 				</div>
 
-				{/* RIGHT: Form - Shows FIRST on mobile */}
 				<Card className="bg-white/5 border-white/10 text-white w-full min-w-0 order-1 lg:order-2">
 					<CardHeader>
 						<CardTitle className="flex items-center gap-2 text-xl">
@@ -158,9 +156,9 @@ export default function Contacts() {
 									<div className="relative">
 										<select id="type" className="w-full h-12 rounded-md bg-white/5 border border-white/10 px-3 text-base text-white appearance-none [&>option]:text-black">
 											<option>Website</option>
+											<option>Web App</option>
 											<option>Game - Godot / Phaser / Roblox</option>
 											<option>Music - FL Studio Beat</option>
-											<option>Art - Ibis Paint</option>
 											<option>Full Project - All of it</option>
 										</select>
 										<ChevronDown className="w-5 h-5 text-white/50 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" />
